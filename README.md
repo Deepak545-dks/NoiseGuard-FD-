@@ -34,4 +34,3 @@ evaluate → rank by mean F1 → save the best model (joblib)
 > and each sensor's correlation with the label is below 0.03. The features carry
 > very little signal, so the Decision Tree is "most robust" only in a relative sense.
 
-## Repository Structure
